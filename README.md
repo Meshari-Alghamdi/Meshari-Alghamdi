@@ -1,7 +1,7 @@
 <p>
 <picture>
-    <source media="(max-width: 760px)" srcset="./assets/falcon-mobile.svg">
-    <img src="./assets/falcon.svg" width="100%" alt="Meshari Alghamdi — AI student at IAU interested in machine learning and computer vision.">
+    <source media="(max-width: 760px)" srcset="./assets/ithra-mobile.svg">
+    <img src="./assets/ithra.svg" width="100%" alt="Meshari Alghamdi — AI student at IAU. Machine learning, deep learning and computer vision. Illustration of Ithra in Dhahran.">
   </picture>
 </p>
 
